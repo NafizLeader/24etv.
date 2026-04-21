@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<script src="https://pl29211776.profitablecpmratenetwork.com/5f/e7/6c/5fe76cf53af44721f882ae36d787e560.js"></script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>২৪ শে TV | সর্বশেষ সংবাদ</title>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --red: #e8000d;
+  --gold: #f5c200;
+  --blue: #0057b8;
+  --dark: #0a0a0f;
+  --light: #f5f5f0;
+  --gray: #888;
+  --card-bg: #fff;
+  --border: #e0e0e0;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Hind Siliguri', sans-serif;
+  background: #f0f0eb;
+  color: #111;
+}
+
+/* ===== TICKER ===== */
+.ticker-wrap {
+  background: var(--red);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  height: 36px;
+}
+.ticker-label {
+  background: var(--dark);
+  color: var(--gold);
+  padding: 0 18px;
+  font-weight: 700;
+  font-size: 13px;
+  white-space: nowrap;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  letter-spacing: 1px;
+}
+.ticker-track {
+  display: flex;
+  gap: 60px;
+  animation: tickerMove 30s linear infinite;
+  white-space: nowrap;
+  font-size: 13px;
+  padding-left: 30px;
+}
+.ticker-track span::before { content: "● "; color: var(--gold); }
+@keyframes tickerMove { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+/* ===== HEADER ===== */
+header {
+  background: var(--dark);
+  padding: 0 0 0 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.4);
+}
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 24px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+.logo-icon {
+  width: 56px;
+  height: 56px;
+  position: relative;
+  flex-shrink: 0;
+}
+.logo-icon svg { width: 100%; height: 100%; }
+.logo-text {
+  display: flex;
+  flex-direction: column;
+}
+.logo-bn {
+  font-family: 'Tiro Bangla', serif;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+  background: linear-gradient(90deg, #e8000d 0%, #f5c200 35%, #00c853 60%, #0057b8 85%, #e8000d 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 3s linear infinite;
+  text-shadow: none;
+  filter: drop-shadow(0 0 8px rgba(245,194,0,0.4));
+}
+@keyframes shimmer { to { background-position: 200% center; } }
+.logo-tagline {
+  font-size: 11px;
+  color: rgba(255,255,255,0.5);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+.header-date {
+  color: rgba(255,255,255,0.5);
+  font-size: 12px;
+  text-align: right;
+  line-height: 1.6;
+}
+.header-date strong { color: var(--gold); display: block; font-size: 14px; }
+
+/* NAV */
+nav {
+  background: rgba(255,255,255,0.04);
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+nav::-webkit-scrollbar { display: none; }
+nav a {
+  color: rgba(255,255,255,0.75);
+  text-decoration: none;
+  padding: 12px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s;
+}
+nav a:hover, nav a.active {
+  color: var(--gold);
+  border-bottom-color: var(--gold);
+}
+nav a:first-child { color: var(--gold); border-bottom-color: var(--gold); }
+
+/* ===== BANNER AD ===== */
+.ad-banner {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border: 1px dashed rgba(245,194,0,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255,255,255,0.3);
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  position: relative;
+  overflow: hidden;
+}
+.ad-banner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(255,255,255,0.02) 10px, rgba(255,255,255,0.02) 20px);
+}
+.ad-banner-top { height: 90px; margin: 12px 24px; border-radius: 8px; }
+.ad-banner span { position: relative; z-index: 1; }
+
+/* ===== MAIN LAYOUT ===== */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 16px; }
+
+/* ===== HERO SECTION ===== */
+.hero { padding: 20px 24px; }
+.hero-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+.hero-main {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--dark);
+  cursor: pointer;
+}
+.hero-main img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  display: block;
+  opacity: 0.8;
+}
+.hero-placeholder {
+  width: 100%;
+  height: 380px;
+  background: linear-gradient(135deg, #1a1a2e, #2d1b69, #11998e);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+}
+.hero-overlay {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  padding: 60px 20px 20px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.92));
+}
+.hero-cat {
+  background: var(--red);
+  color: #fff;
+  padding: 3px 10px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+.hero-title {
+  font-family: 'Tiro Bangla', serif;
+  font-size: 24px;
+  color: #fff;
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+.hero-meta { color: rgba(255,255,255,0.5); font-size: 12px; }
+
+/* Side posts */
+.hero-side { display: flex; flex-direction: column; gap: 12px; }
+.side-post {
+  background: var(--card-bg);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: 1px solid var(--border);
+}
+.side-post:hover { transform: translateY(-2px); box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+.side-img {
+  width: 90px;
+  height: 75px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+.side-info { flex: 1; }
+.side-cat { font-size: 10px; color: var(--red); font-weight: 700; text-transform: uppercase; }
+.side-title { font-size: 14px; font-weight: 600; line-height: 1.4; margin: 4px 0; color: #111; }
+.side-time { font-size: 11px; color: var(--gray); }
+
+/* ===== SECTION HEADER ===== */
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--border);
+}
+.section-header h2 {
+  font-family: 'Tiro Bangla', serif;
+  font-size: 20px;
+  color: var(--dark);
+  position: relative;
+}
+.section-header h2::before {
+  content: '';
+  position: absolute;
+  left: -16px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 100%;
+  background: var(--red);
+  border-radius: 2px;
+}
+.see-all {
+  margin-left: auto;
+  color: var(--red);
+  font-size: 12px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* ===== NEWS GRID ===== */
+.news-section { padding: 0 24px 24px; }
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.news-card {
+  background: var(--card-bg);
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: 1px solid var(--border);
+}
+.news-card:hover { transform: translateY(-3px); box-shadow: 0 8px 30px rgba(0,0,0,0.12); }
+.card-img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  background: linear-gradient(135deg, #f093fb, #f5576c);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+}
+.card-body { padding: 14px; }
+.card-cat { font-size: 10px; color: var(--red); font-weight: 700; text-transform: uppercase; margin-bottom: 6px; }
+.card-title {
+  font-family: 'Tiro Bangla', serif;
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 10px;
+  color: #111;
+}
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--gray);
+}
+
+/* ===== AD - IN FEED ===== */
+.ad-infeed {
+  grid-column: 1 / -1;
+  height: 100px;
+  border-radius: 10px;
+  margin: 4px 0;
+}
+
+/* ===== TWO COLUMN LAYOUT ===== */
+.two-col {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  padding: 0 24px 24px;
+}
+
+/* ===== POETRY / OPINION SECTION ===== */
+.opinion-card {
+  background: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 100%);
+  border-radius: 12px;
+  padding: 20px;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 14px;
+  cursor: pointer;
+  border: 1px solid rgba(245,194,0,0.2);
+}
+.opinion-card::before {
+  content: '"';
+  position: absolute;
+  top: -10px;
+  right: 20px;
+  font-size: 120px;
+  color: rgba(245,194,0,0.08);
+  font-family: Georgia, serif;
+  line-height: 1;
+}
+.op-type { color: var(--gold); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 8px; }
+.op-title { font-family: 'Tiro Bangla', serif; font-size: 17px; line-height: 1.5; margin-bottom: 10px; }
+.op-excerpt { font-size: 13px; color: rgba(255,255,255,0.6); line-height: 1.7; }
+.op-author { margin-top: 12px; font-size: 12px; color: var(--gold); }
+
+/* ===== SIDEBAR ===== */
+.sidebar {}
+.sidebar-widget { background: var(--card-bg); border-radius: 12px; padding: 16px; margin-bottom: 20px; border: 1px solid var(--border); }
+.widget-title {
+  font-family: 'Tiro Bangla', serif;
+  font-size: 16px;
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+  border-bottom: 2px solid var(--red);
+  color: var(--dark);
+}
+.trending-item {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 14px;
+  cursor: pointer;
+}
+.trend-num {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--border);
+  flex-shrink: 0;
+  line-height: 1;
+  min-width: 30px;
+}
+.trending-item:hover .trend-num { color: var(--red); }
+.trend-title { font-size: 13px; line-height: 1.5; color: #333; font-weight: 500; }
+
+/* ===== AD SIDEBAR ===== */
+.ad-sidebar {
+  width: 100%;
+  height: 250px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* ===== SOCIAL BAR AD ===== */
+.social-ad-bar {
+  background: linear-gradient(90deg, #0057b8, #0099ff, #00c853, #f5c200, #e8000d);
+  background-size: 300% 100%;
+  animation: gradientFlow 4s ease infinite;
+  padding: 10px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+@keyframes gradientFlow { 0%,100%{background-position:0% 50%} 50%{background-position:100% 50%} }
+.social-ad-bar span { color: #fff; font-size: 12px; font-weight: 600; letter-spacing: 1px; }
+.social-ad-bar .ad-slot {
+  background: rgba(0,0,0,0.2);
+  border: 1px dashed rgba(255,255,255,0.4);
+  padding: 6px 20px;
+  border-radius: 20px;
+  color: rgba(255,255,255,0.7);
+  font-size: 11px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: var(--dark);
+  color: rgba(255,255,255,0.7);
+  margin-top: 40px;
+}
+.footer-ad {
+  height: 100px;
+  background: rgba(255,255,255,0.03);
+  border-top: 1px dashed rgba(255,255,255,0.1);
+  border-bottom: 1px dashed rgba(255,255,255,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255,255,255,0.2);
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+.footer-main {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 32px;
+  padding: 40px 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.footer-brand .logo-bn { font-size: 22px; }
+.footer-desc { font-size: 13px; line-height: 1.8; margin-top: 12px; color: rgba(255,255,255,0.4); }
+.footer-col h4 { color: var(--gold); font-size: 14px; margin-bottom: 14px; text-transform: uppercase; letter-spacing: 1px; }
+.footer-col a { display: block; color: rgba(255,255,255,0.5); text-decoration: none; font-size: 13px; margin-bottom: 8px; transition: color 0.2s; }
+.footer-col a:hover { color: var(--gold); }
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding: 16px 24px;
+  text-align: center;
+  font-size: 12px;
+  color: rgba(255,255,255,0.3);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ===== POPUNDER NOTICE ===== */
+.popunder-area {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--dark);
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  padding: 14px 18px;
+  color: #fff;
+  font-size: 12px;
+  z-index: 999;
+  max-width: 280px;
+  display: none;
+}
+.popunder-area.show { display: block; animation: slideUp 0.3s ease; }
+@keyframes slideUp { from { transform: translateY(20px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+.pop-close { float: right; cursor: pointer; color: var(--gold); margin-left: 10px; font-size: 16px; }
+.pop-label { color: var(--gold); font-size: 10px; font-weight: 700; text-transform: uppercase; margin-bottom: 5px; }
+
+/* ===== ADMIN LINK ===== */
+.admin-btn {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: var(--red);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  z-index: 999;
+  box-shadow: 0 4px 20px rgba(232,0,13,0.4);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: transform 0.2s;
+}
+.admin-btn:hover { transform: scale(1.05); }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .news-grid { grid-template-columns: repeat(2, 1fr); }
+  .two-col { grid-template-columns: 1fr; }
+  .footer-main { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .news-grid { grid-template-columns: 1fr; }
+  .hero, .news-section, .two-col { padding-left: 12px; padding-right: 12px; }
+  .ad-banner-top { margin: 8px 12px; }
+  .footer-main { grid-template-columns: 1fr; padding: 24px 12px; }
+}
+</style>
+</head>
+<body>
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker-label">🔴 সর্বশেষ</div>
+  <div class="ticker-track" id="tickerTrack">
+    <span>সংসদে বাজেট অধিবেশন শুরু হচ্ছে আগামীকাল</span>
+    <span>দেশে নতুন বিনিয়োগ নীতি ঘোষণা করল সরকার</span>
+    <span>ঢাকায় তাপমাত্রা বেড়ে ৩৮ ডিগ্রি ছুঁয়েছে</span>
+    <span>জাতীয় ক্রিকেট দলের নতুন কোচ নিয়োগ হলো</span>
+    <span>আন্তর্জাতিক মুদ্রা তহবিলের সাথে নতুন চুক্তি</span>
+    <span>সংসদে বাজেট অধিবেশন শুরু হচ্ছে আগামীকাল</span>
+    <span>দেশে নতুন বিনিয়োগ নীতি ঘোষণা করল সরকার</span>
+    <span>ঢাকায় তাপমাত্রা বেড়ে ৩৮ ডিগ্রি ছুঁয়েছে</span>
+    <span>জাতীয় ক্রিকেট দলের নতুন কোচ নিয়োগ হলো</span>
+    <span>আন্তর্জাতিক মুদ্রা তহবিলের সাথে নতুন চুক্তি</span>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="header-top">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">
+        <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="30" cy="30" r="28" fill="#0a0a0f" stroke="url(#lg1)" stroke-width="2"/>
+          <circle cx="30" cy="30" r="8" fill="none" stroke="url(#lg2)" stroke-width="2"/>
+          <circle cx="30" cy="30" r="3" fill="#f5c200"/>
+          <line x1="30" y1="4" x2="30" y2="14" stroke="#e8000d" stroke-width="2" stroke-linecap="round"/>
+          <line x1="30" y1="46" x2="30" y2="56" stroke="#0057b8" stroke-width="2" stroke-linecap="round"/>
+          <line x1="4" y1="30" x2="14" y2="30" stroke="#00c853" stroke-width="2" stroke-linecap="round"/>
+          <line x1="46" y1="30" x2="56" y2="30" stroke="#f5c200" stroke-width="2" stroke-linecap="round"/>
+          <defs>
+            <linearGradient id="lg1" x1="0" y1="0" x2="60" y2="60">
+              <stop offset="0%" stop-color="#e8000d"/>
+              <stop offset="50%" stop-color="#f5c200"/>
+              <stop offset="100%" stop-color="#0057b8"/>
+            </linearGradient>
+            <linearGradient id="lg2" x1="0" y1="0" x2="60" y2="60">
+              <stop offset="0%" stop-color="#f5c200"/>
+              <stop offset="100%" stop-color="#00c853"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <div class="logo-text">
+        <span class="logo-bn">২৪ শে TV</span>
+        <span class="logo-tagline">সত্যের সন্ধানে • সবার আগে</span>
+      </div>
+    </a>
+    <div class="header-date">
+      <strong id="currentDate"></strong>
+      <span id="currentTime"></span>
+    </div>
+  </div>
+  <nav>
+    <a href="#" class="active">হোম</a>
+    <a href="#">জাতীয়</a>
+    <a href="#">রাজনীতি</a>
+    <a href="#">আন্তর্জাতিক</a>
+    <a href="#">অর্থনীতি</a>
+    <a href="#">খেলাধুলা</a>
+    <a href="#">প্রযুক্তি</a>
+    <a href="#">বিনোদন</a>
+    <a href="#">মতামত</a>
+    <a href="#">কবিতা</a>
+    <a href="#">ভিডিও</a>
+  </nav>
+</header>
+
+<!-- BANNER AD TOP -->
+<div class="ad-banner ad-banner-top">
+  <!-- Adsterra / Monetag Banner Ad কোড এখানে বসান -->
+  <span>📢 বিজ্ঞাপন — ৯৭০×৯০ Leaderboard</span>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-grid">
+    <div class="hero-main" onclick="location.href='post.html'">
+      <div class="hero-placeholder">📰</div>
+      <div class="hero-overlay">
+        <span class="hero-cat">শীর্ষ সংবাদ</span>
+        <div class="hero-title">দেশের অর্থনীতিতে নতুন মাইলফলক — জিডিপি প্রবৃদ্ধিতে রেকর্ড অর্জন করেছে বাংলাদেশ</div>
+        <div class="hero-meta">২১ এপ্রিল ২০২৬ • সম্পাদনা পরিষদ</div>
+      </div>
+    </div>
+    <div class="hero-side">
+      <div class="side-post" onclick="location.href='post.html'">
+        <div class="side-img">🌏</div>
+        <div class="side-info">
+          <div class="side-cat">আন্তর্জাতিক</div>
+          <div class="side-title">মধ্যপ্রাচ্যে শান্তি আলোচনায় নতুন অগ্রগতি</div>
+          <div class="side-time">২ ঘণ্টা আগে</div>
+        </div>
+      </div>
+      <div class="side-post" onclick="location.href='post.html'">
+        <div class="side-img" style="background:linear-gradient(135deg,#f093fb,#f5576c)">🏏</div>
+        <div class="side-info">
+          <div class="side-cat">খেলাধুলা</div>
+          <div class="side-title">বাংলাদেশ দল টেস্টে ঐতিহাসিক জয় পেল</div>
+          <div class="side-time">৪ ঘণ্টা আগে</div>
+        </div>
+      </div>
+      <div class="side-post" onclick="location.href='post.html'">
+        <div class="side-img" style="background:linear-gradient(135deg,#4facfe,#00f2fe)">💻</div>
+        <div class="side-info">
+          <div class="side-cat">প্রযুক্তি</div>
+          <div class="side-title">দেশে ৫জি নেটওয়ার্ক চালু হচ্ছে আগামী মাসে</div>
+          <div class="side-time">৬ ঘণ্টা আগে</div>
+        </div>
+      </div>
+      <div class="side-post" onclick="location.href='post.html'">
+        <div class="side-img" style="background:linear-gradient(135deg,#43e97b,#38f9d7)">💰</div>
+        <div class="side-info">
+          <div class="side-cat">অর্থনীতি</div>
+          <div class="side-title">রেমিট্যান্স প্রবাহে নতুন রেকর্ড এপ্রিল মাসে</div>
+          <div class="side-time">৮ ঘণ্টা আগে</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SOCIAL BAR AD -->
+<div class="social-ad-bar">
+  <span>📣 বিজ্ঞাপন</span>
+  <!-- Monetag Social Bar কোড এখানে বসান -->
+  <div class="ad-slot">Social Bar Ad — Monetag কোড এখানে</div>
+  <span>📣 বিজ্ঞাপন</span>
+</div>
+
+<!-- NEWS GRID -->
+<div class="news-section" style="padding-top:24px">
+  <div class="section-header" style="padding-left:16px">
+    <h2 style="padding-left:16px">সর্বশেষ সংবাদ</h2>
+    <a href="#" class="see-all">সব দেখুন →</a>
+  </div>
+  <div class="news-grid">
+    <div class="news-card" onclick="location.href='post.html'">
+      <div class="card-img">🏛️</div>
+      <div class="card-body">
+        <div class="card-cat">রাজনীতি</div>
+        <div class="card-title">জাতীয় সংসদে গুরুত্বপূর্ণ বিল পাস হলো আজ</div>
+        <div class="card-footer"><span>২১ এপ্রিল ২০২৬</span><span>👁 ১.২ক</span></div>
+      </div>
+    </div>
+    <div class="news-card" onclick="location.href='post.html'">
+      <div class="card-img" style="background:linear-gradient(135deg,#a18cd1,#fbc2eb)">🌧️</div>
+      <div class="card-body">
+        <div class="card-cat">আবহাওয়া</div>
+        <div class="card-title">কালবৈশাখী আসছে — ঢাকাসহ সারা দেশে সতর্কতা জারি</div>
+        <div class="card-footer"><span>২১ এপ্রিল ২০২৬</span><span>👁 ৮৫০</span></div>
+      </div>
+    </div>
+    <div class="news-card" onclick="location.href='post.html'">
+      <div class="card-img" style="background:linear-gradient(135deg,#ffecd2,#fcb69f)">🎬</div>
+      <div class="card-body">
+        <div class="card-cat">বিনোদন</div>
+        <div class="card-title">ঢালিউডে নতুন চলচ্চিত্র মুক্তি পেল এ সপ্তাহে</div>
+        <div class="card-footer"><span>২০ এপ্রিল ২০২৬</span><span>👁 ২.১ক</span></div>
+      </div>
+    </div>
+
+    <!-- IN-FEED AD -->
+    <div class="ad-banner ad-infeed">
+      <!-- Adsterra Native / In-Feed Ad কোড এখানে -->
+      <span>📢 In-Feed বিজ্ঞাপন — Adsterra/Monetag কোড এখানে বসান</span>
+    </div>
+
+    <div class="news-card" onclick="location.href='post.html'">
+      <div class="card-img" style="background:linear-gradient(135deg,#d4fc79,#96e6a1)">🌾</div>
+      <div class="card-body">
+        <div class="card-cat">কৃষি</div>
+        <div class="card-title">বোরো ধানের বাম্পার ফলনে কৃষকদের মুখে হাসি</div>
+        <div class="card-footer"><span>২০ এপ্রিল ২০২৬</span><span>👁 ৬৩০</span></div>
+      </div>
+    </div>
+    <div class="news-card" onclick="location.href='post.html'">
+      <div class="card-img" style="background:linear-gradient(135deg,#89f7fe,#66a6ff)">⚖️</div>
+      <div class="card-body">
+        <div class="card-cat">আইন-আদালত</div>
+        <div class="card-title">সুপ্রিম কোর্টে ঐতিহাসিক রায় ঘোষণা করা হলো</div>
+        <div class="card-footer"><span>১৯ এপ্রিল ২০২৬</span><span>👁 ১.৫ক</span></div>
+      </div>
+    </div>
+    <div class="news-card" onclick="location.href='post.html'">
+      <div class="card-img" style="background:linear-gradient(135deg,#fddb92,#d1fdff)">🎓</div>
+      <div class="card-body">
+        <div class="card-cat">শিক্ষা</div>
+        <div class="card-title">এসএসসি পরীক্ষার ফল প্রকাশ পেতে পারে আগামী সপ্তাহে</div>
+        <div class="card-footer"><span>১৯ এপ্রিল ২০২৬</span><span>👁 ৩.৭ক</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TWO COLUMN: OPINION + SIDEBAR -->
+<div class="two-col">
+  <div>
+    <!-- Opinion / Poetry Section -->
+    <div class="section-header" style="padding-left:16px; margin-bottom:16px">
+      <h2 style="padding-left:16px">মতামত ও কবিতা</h2>
+      <a href="#" class="see-all">সব দেখুন →</a>
+    </div>
+
+    <div class="opinion-card">
+      <div class="op-type">✍️ মতামত</div>
+      <div class="op-title">গণতন্ত্রের পথে বাধা নাকি সম্ভাবনা — একটি বিশ্লেষণ</div>
+      <div class="op-excerpt">আজকের বাংলাদেশে গণতান্ত্রিক প্রক্রিয়া কতটা মজবুত? নাগরিক সমাজের ভূমিকা কী হওয়া উচিত — এই প্রশ্নগুলো আমাদের সামনে নতুনভাবে হাজির হচ্ছে...</div>
+      <div class="op-author">— আবু তাহের, সিনিয়র সাংবাদিক</div>
+    </div>
+
+    <div class="opinion-card" style="background:linear-gradient(135deg,#0d0d0d,#1a0a2e)">
+      <div class="op-type" style="color:#a78bfa">🌙 কবিতা</div>
+      <div class="op-title">নদীর কান্না</div>
+      <div class="op-excerpt">বুড়িগঙ্গার জলে আজ / কেবলই বিষের ছায়া / একদিন যেথায় ছিল / মাছের রঙিন খেলা...</div>
+      <div class="op-author" style="color:#a78bfa">— কবি রফিকুল ইসলাম</div>
+    </div>
+
+    <div class="opinion-card" style="background:linear-gradient(135deg,#0a1a0a,#0a2e1a)">
+      <div class="op-type" style="color:#34d399">💭 যুক্তি-তর্ক</div>
+      <div class="op-title">কৃত্রিম বুদ্ধিমত্তা কি আমাদের চাকরি কেড়ে নেবে?</div>
+      <div class="op-excerpt">প্রযুক্তির অগ্রগতি অনিবার্য। কিন্তু মানুষের সৃজনশীলতা ও আবেগ — এই দুটো জিনিস কোনো যন্ত্র কি কখনো ধারণ করতে পারবে?...</div>
+      <div class="op-author" style="color:#34d399">— ড. ফরিদা বেগম, অধ্যাপক</div>
+    </div>
+  </div>
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <!-- SIDEBAR AD -->
+    <div class="ad-banner ad-sidebar">
+      <!-- Adsterra 300x250 বা Monetag কোড এখানে -->
+      <span>📢 ৩০০×২৫০<br>সাইডবার বিজ্ঞাপন</span>
+    </div>
+
+    <div class="sidebar-widget">
+      <div class="widget-title">🔥 জনপ্রিয় সংবাদ</div>
+      <div class="trending-item"><div class="trend-num">১</div><div class="trend-title">বাজেটে শিক্ষা খাতে সর্বোচ্চ বরাদ্দের ঘোষণা</div></div>
+      <div class="trending-item"><div class="trend-num">২</div><div class="trend-title">ঢাকা-চট্টগ্রাম মহাসড়কে নতুন লেন চালু</div></div>
+      <div class="trending-item"><div class="trend-num">৩</div><div class="trend-title">এশিয়া কাপে বাংলাদেশের সম্ভাবনা কতটুকু</div></div>
+      <div class="trending-item"><div class="trend-num">৪</div><div class="trend-title">তেলের দাম কমছে — বাজারে প্রভাব পড়বে কবে</div></div>
+      <div class="trending-item"><div class="trend-num">৫</div><div class="trend-title">নতুন স্বাস্থ্য বিমা নীতি — কারা সুবিধা পাবেন</div></div>
+    </div>
+
+    <div class="sidebar-widget">
+      <div class="widget-title">📂 বিভাগ</div>
+      <a href="#" style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid #f0f0f0;text-decoration:none;color:#333;font-size:13px">জাতীয় <span style="color:var(--red)">৪৮</span></a>
+      <a href="#" style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid #f0f0f0;text-decoration:none;color:#333;font-size:13px">রাজনীতি <span style="color:var(--red)">৩২</span></a>
+      <a href="#" style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid #f0f0f0;text-decoration:none;color:#333;font-size:13px">মতামত <span style="color:var(--red)">২৫</span></a>
+      <a href="#" style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid #f0f0f0;text-decoration:none;color:#333;font-size:13px">কবিতা <span style="color:var(--red)">১৯</span></a>
+      <a href="#" style="display:flex;justify-content:space-between;padding:7px 0;text-decoration:none;color:#333;font-size:13px">আন্তর্জাতিক <span style="color:var(--red)">৪১</span></a>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER AD -->
+<footer>
+  <div class="footer-ad">
+    <!-- Adsterra / Monetag Footer Banner কোড এখানে বসান -->
+    📢 ফুটার বিজ্ঞাপন — ৯৭০×৯০ — Adsterra/Monetag কোড এখানে
+  </div>
+  <div class="footer-main">
+    <div class="footer-brand">
+      <div class="logo-bn" style="font-family:'Tiro Bangla',serif;font-size:22px;background:linear-gradient(90deg,#e8000d,#f5c200,#00c853,#0057b8);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">২৪ শে TV</div>
+      <div class="footer-desc">সত্যের সন্ধানে, সবার আগে। বাংলাদেশের অন্যতম নির্ভরযোগ্য অনলাইন সংবাদ পোর্টাল। জাতীয়, আন্তর্জাতিক, রাজনীতি, অর্থনীতি সহ সকল বিষয়ে সর্বশেষ সংবাদ পড়ুন।</div>
+    </div>
+    <div class="footer-col">
+      <h4>বিভাগ</h4>
+      <a href="#">জাতীয়</a><a href="#">রাজনীতি</a><a href="#">আন্তর্জাতিক</a><a href="#">অর্থনীতি</a><a href="#">খেলাধুলা</a>
+    </div>
+    <div class="footer-col">
+      <h4>লেখালেখি</h4>
+      <a href="#">মতামত</a><a href="#">কবিতা</a><a href="#">যুক্তি-তর্ক</a><a href="#">ফিচার</a><a href="#">সাক্ষাৎকার</a>
+    </div>
+    <div class="footer-col">
+      <h4>তথ্য</h4>
+      <a href="#">আমাদের সম্পর্কে</a><a href="#">যোগাযোগ</a><a href="#">বিজ্ঞাপন</a><a href="#">গোপনীয়তা</a><a href="#">শর্তাবলী</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © ২০২৬ ২৪ শে TV। সর্বস্বত্ব সংরক্ষিত। | সত্যের সন্ধানে • সবার আগে
+  </div>
+</footer>
+
+<!-- POPUNDER AD (Monetag) -->
+<div class="popunder-area" id="popunder">
+  <span class="pop-close" onclick="document.getElementById('popunder').style.display='none'">✕</span>
+  <div class="pop-label">📢 বিজ্ঞাপন</div>
+  Monetag Popunder কোড এখানে বসান
+</div>
+
+<!-- ADMIN BUTTON -->
+<a href="admin.html" class="admin-btn">⚙️ অ্যাডমিন</a>
+
+<script>
+// Date & Time
+function updateClock() {
+  const now = new Date();
+  const bn = ['রবিবার','সোমবার','মঙ্গলবার','বুধবার','বৃহস্পতিবার','শুক্রবার','শনিবার'];
+  const months = ['জানুয়ারি','ফেব্রুয়ারি','মার্চ','এপ্রিল','মে','জুন','জুলাই','আগস্ট','সেপ্টেম্বর','অক্টোবর','নভেম্বর','ডিসেম্বর'];
+  document.getElementById('currentDate').textContent = bn[now.getDay()] + ', ' + now.getDate() + ' ' + months[now.getMonth()] + ' ' + now.getFullYear();
+  document.getElementById('currentTime').textContent = now.toLocaleTimeString('bn-BD');
+}
+updateClock(); setInterval(updateClock, 1000);
+
+// Show popunder after 5 seconds
+setTimeout(() => { document.getElementById('popunder').classList.add('show'); }, 5000);
+</script>
+</body>
+<script src="https://pl29211778.profitablecpmratenetwork.com/13/37/39/1337391c1c91f582df6e0ffde73ecedf.js"></script>
+
+</html>
